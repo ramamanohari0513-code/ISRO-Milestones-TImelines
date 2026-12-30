@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeline — ISRO Milestones Timeline</title>
+    <meta
+      name="description"
+      content="Browse 20 key ISRO milestones from 1962 to 2025 along an interactive horizontal timeline with mission cards and briefing sheets. CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="timeline">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">ISRO Milestones</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Overview</a>
+          <a href="timeline.html" class="nav-link" aria-current="page">Timeline</a>
+          <a href="quiz.html" class="nav-link">Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="quiz.html" class="btn btn-primary btn-sm header-cta">Start Quiz</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Overview</a></li>
+          <li><a href="timeline.html" class="mobile-nav-link" aria-current="page">Timeline</a></li>
+          <li><a href="quiz.html" class="mobile-nav-link">Quiz</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        </ul>
+        <a href="quiz.html" class="btn btn-primary mobile-drawer-cta">Start Quiz</a>
+      </nav>
+    </div>
+
+    <main id="main-content" class="main-content">
+      <section class="page-header">
+        <div class="container">
+          <p class="section-eyebrow data-num">1962 – 2025 · 20 Mission Records</p>
+          <h1 class="page-title">Horizontal Milestones Timeline</h1>
+          <p class="page-lead">
+            Scroll horizontally, drag the track, or use the arrow buttons and progress slider to reveal each mission along the orbital axis. Open any mission card to read its full technical briefing.
+          </p>
+        </div>
+      </section>
+
+      <!-- Filter & Scrubber Controls -->
+      <section class="timeline-controls" aria-label="Timeline filters and navigation">
+        <div class="container">
+          <div class="controls-row">
+            <div class="filter-group" role="group" aria-label="Filter by era">
+              <button type="button" class="segment-btn" data-era="All" aria-pressed="true">All Eras</button>
+              <button type="button" class="segment-btn" data-era="Foundations" aria-pressed="false">Foundations</button>
+              <button type="button" class="segment-btn" data-era="Orbital Reach" aria-pressed="false">Orbital Reach</button>
+              <button type="button" class="segment-btn" data-era="Lunar & Mars" aria-pressed="false">Lunar &amp; Mars</button>
+              <button type="button" class="segment-btn" data-era="Next Horizon" aria-pressed="false">Next Horizon</button>
+            </div>
+
+            <div class="filter-group">
+              <label for="program-filter" class="sr-only">Filter by program</label>
+              <select id="program-filter" class="filter-select">
+                <option value="All">All Programs</option>
+                <option value="Institutions">Institutions &amp; Sounding</option>
+                <option value="Launch Vehicles">Launch Vehicles</option>
+                <option value="Satellites">Satellites &amp; NavIC</option>
+                <option value="Deep Space">Deep Space</option>
+                <option value="Docking & RLV">Docking &amp; RLV</option>
+              </select>
+
+              <div class="view-toggle" role="group" aria-label="Layout view">
+                <button type="button" class="view-toggle-btn" data-view="track" aria-pressed="true">Track</button>
+                <button type="button" class="view-toggle-btn" data-view="grid" aria-pressed="false">Grid</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-nav-bar" id="timeline-nav-bar">
+            <div class="scrubber-wrap">
+              <label for="timeline-scrubber" class="sr-only">Scroll horizontal timeline</label>
+              <input
+                type="range"
+                id="timeline-scrubber"
+                class="timeline-scrubber"
+                min="0"
+                max="100"
+                value="0"
+              />
+              <span id="track-count" class="track-count">20 missions shown</span>
+            </div>
+
+            <div class="track-arrows">
+              <button type="button" id="scroll-prev" class="arrow-btn" aria-label="Scroll timeline left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button type="button" id="scroll-next" class="arrow-btn" aria-label="Scroll timeline right">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horizontal Timeline Stage -->
+      <section class="timeline-stage" aria-label="ISRO milestones sequence">
+        <div
+          id="timeline-viewport"
+          class="timeline-viewport"
+          tabindex="0"
+          aria-label="Scrollable mission timeline. Use left and right arrow keys to navigate."
+        >
+          <div id="timeline-track" class="timeline-track">
+            <!-- Populated cleanly by script.js with mission cards & SVG schematics -->
+            <noscript>
+              <div class="timeline-empty">
+                <p>Enable JavaScript to browse the interactive horizontal mission timeline and open detailed briefings.</p>
+              </div>
+            </noscript>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="era-ruler" aria-label="Quick jump to decade">
+            <span>Jump to decade:</span>
+            <button type="button" class="era-jump-link data-num" data-jump-year="1962">1960s</button>
+            <button type="button" class="era-jump-link data-num" data-jump-year="1975">1970s</button>
+            <button type="button" class="era-jump-link data-num" data-jump-year="1980">1980s</button>
+            <button type="button" class="era-jump-link data-num" data-jump-year="1994">1990s</button>
+            <button type="button" class="era-jump-link data-num" data-jump-year="2001">2000s</button>
+            <button type="button" class="era-jump-link data-num" data-jump-year="2013">2010s</button>
+            <button type="button" class="era-jump-link data-num" data-jump-year="2023">2020s</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mission Briefing Modal -->
+    <div id="mission-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <div>
+            <p id="modal-meta" class="muted-meta"></p>
+            <h2 id="modal-title" class="modal-title">Mission Title</h2>
+          </div>
+          <button type="button" id="modal-close" class="modal-close" aria-label="Close mission briefing">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div id="modal-media" class="modal-media"></div>
+
+        <div class="modal-body">
+          <p id="modal-lead" class="modal-lead"></p>
+
+          <dl id="modal-specs" class="modal-specs"></dl>
+
+          <div class="modal-detail-grid">
+            <div>
+              <h3 class="modal-block-title">Primary Objective</h3>
+              <p id="modal-objective" class="modal-block-text"></p>
+            </div>
+            <div>
+              <h3 class="modal-block-title">Historical Significance</h3>
+              <p id="modal-significance" class="modal-block-text"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" id="modal-prev" class="btn btn-ghost btn-sm">Previous Mission</button>
+          <span id="modal-position" class="track-count">1 / 20</span>
+          <button type="button" id="modal-next" class="btn btn-secondary btn-sm">Next Mission</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="index.html" class="footer-brand">ISRO Milestones Timeline</a>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Overview</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="co-credit-lockup" aria-label="Equal project credits">
+            <span class="credit-entity">CMR School, Kundapally</span>
+            <span class="credit-divider" aria-hidden="true"></span>
+            <a href="https://oroindia.com" class="credit-entity" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+          </div>
+          <p class="footer-note">Educational static archive · Indian space milestones 1962–2025</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

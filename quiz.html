@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz — ISRO Milestones Timeline</title>
+    <meta
+      name="description"
+      content="Test your knowledge of ISRO history, launch vehicles, lunar landers, and planetary missions. CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="quiz">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">ISRO Milestones</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Overview</a>
+          <a href="timeline.html" class="nav-link">Timeline</a>
+          <a href="quiz.html" class="nav-link" aria-current="page">Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="timeline.html" class="btn btn-primary btn-sm header-cta">Explore Timeline</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Overview</a></li>
+          <li><a href="timeline.html" class="mobile-nav-link">Timeline</a></li>
+          <li><a href="quiz.html" class="mobile-nav-link" aria-current="page">Quiz</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        </ul>
+        <a href="timeline.html" class="btn btn-primary mobile-drawer-cta">Explore Timeline</a>
+      </nav>
+    </div>
+
+    <main id="main-content" class="main-content">
+      <section class="page-header">
+        <div class="container">
+          <p class="section-eyebrow data-num">Interactive Knowledge Check</p>
+          <h1 class="page-title">Mission Knowledge Quiz</h1>
+          <p class="page-lead">
+            Verify what you know about Indian launch vehicles, early sounding rockets, lunar landings, Mars orbit insertion, and autonomous docking. Use keys 1–4 to answer and Enter to continue.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container quiz-layout">
+          <div id="quiz-root" class="quiz-panel" aria-live="polite">
+            <!-- Initial Setup View (managed cleanly by script.js) -->
+            <p class="section-eyebrow data-num">Select Question Set</p>
+            <h2 class="section-title">Choose a quiz track</h2>
+            <p class="section-subtitle">Each answer includes an immediate explanation grounded in the mission archive.</p>
+
+            <div class="quiz-mode-grid" role="group" aria-label="Quiz topics">
+              <button type="button" class="mode-card is-selected" data-quiz-mode="all" aria-pressed="true">
+                <span class="mode-card-title">All Missions</span>
+                <span class="mode-card-sub">10 questions · 1962–2025</span>
+              </button>
+              <button type="button" class="mode-card" data-quiz-mode="foundations" aria-pressed="false">
+                <span class="mode-card-title">Early Era &amp; Launchers</span>
+                <span class="mode-card-sub">6 questions · SLV-3 to GSLV</span>
+              </button>
+              <button type="button" class="mode-card" data-quiz-mode="deepspace" aria-pressed="false">
+                <span class="mode-card-title">Deep Space &amp; Docking</span>
+                <span class="mode-card-sub">4 questions · Moon to SpaDeX</span>
+              </button>
+            </div>
+
+            <button type="button" id="quiz-start-btn" class="btn btn-primary">Start Quiz</button>
+          </div>
+
+          <aside class="quiz-sidebar" aria-label="Quiz summary and study links">
+            <h2 class="modal-block-title">Score Record</h2>
+            <p class="section-subtitle" style="margin-top: 4px; font-size: 0.88rem;">Best result saved locally in this browser.</p>
+
+            <dl class="sidebar-dl">
+              <div class="sidebar-dl-row">
+                <dt>Best Score</dt>
+                <dd id="quiz-best-score">—</dd>
+              </div>
+              <div class="sidebar-dl-row">
+                <dt>Attempts Completed</dt>
+                <dd id="quiz-attempts">0</dd>
+              </div>
+              <div class="sidebar-dl-row">
+                <dt>Keyboard Shortcuts</dt>
+                <dd style="font-size: 0.85rem; color: var(--ink-secondary);">1–4 Select · Enter Next</dd>
+              </div>
+            </dl>
+
+            <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border-hairline);">
+              <p class="modal-block-title" style="color: var(--ink-primary);">Need a refresher?</p>
+              <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 14px;">Review vehicle details, dates, and mission objectives on the timeline.</p>
+              <a href="timeline.html" class="btn btn-secondary btn-sm" style="width: 100%;">Review Timeline</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="index.html" class="footer-brand">ISRO Milestones Timeline</a>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Overview</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="co-credit-lockup" aria-label="Equal project credits">
+            <span class="credit-entity">CMR School, Kundapally</span>
+            <span class="credit-divider" aria-hidden="true"></span>
+            <a href="https://oroindia.com" class="credit-entity" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+          </div>
+          <p class="footer-note">Educational static archive · Indian space milestones 1962–2025</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

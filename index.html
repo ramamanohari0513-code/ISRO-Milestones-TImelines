@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISRO Milestones Timeline</title>
+    <meta
+      name="description"
+      content="A mission-control minimal archive tracing India's space exploration milestones from 1962 to autonomous orbital docking. Credited equally to CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:title" content="ISRO Milestones Timeline" />
+    <meta
+      property="og:description"
+      content="Explore India's space exploration milestones through an interactive horizontal timeline and mission quiz. CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">ISRO Milestones</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link" aria-current="page">Overview</a>
+          <a href="timeline.html" class="nav-link">Timeline</a>
+          <a href="quiz.html" class="nav-link">Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="timeline.html" class="btn btn-primary btn-sm header-cta">Explore Timeline</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link" aria-current="page">Overview</a></li>
+          <li><a href="timeline.html" class="mobile-nav-link">Timeline</a></li>
+          <li><a href="quiz.html" class="mobile-nav-link">Quiz</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        </ul>
+        <a href="timeline.html" class="btn btn-primary mobile-drawer-cta">Explore Timeline</a>
+      </nav>
+    </div>
+
+    <main id="main-content" class="main-content">
+      <!-- Hero Stage -->
+      <section class="hero-stage" aria-labelledby="hero-title">
+        <div class="hero-media">
+          <img
+            src="src/assets/images/isro_hero_launch_1798527560318.jpg"
+            alt="Night launch of an orbital rocket lifting off from a coastal Indian spaceport launchpad"
+            class="hero-img"
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="hero-grid-overlay" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="hero-kicker">
+              <span class="data-num">1962 – 2025</span>
+              <span class="sep" aria-hidden="true">/</span>
+              <span>Indian Space Research Archive</span>
+            </p>
+            <h1 id="hero-title" class="hero-title">ISRO Milestones Timeline</h1>
+            <p class="hero-lead">
+              Six decades of indigenous launch vehicles, Earth observation constellations, lunar south-polar landing, interplanetary navigation, and autonomous orbital docking arranged along a single horizontal flight record.
+            </p>
+            <div class="hero-actions">
+              <a href="timeline.html" class="btn btn-primary">Open Horizontal Timeline</a>
+              <a href="quiz.html" class="btn btn-secondary">Take the Mission Quiz</a>
+            </div>
+          </div>
+
+          <aside class="hero-caption-col" aria-label="Launch reference">
+            <p class="hero-caption-title">13.72° N · 80.23° E</p>
+            <p class="hero-caption-sub">Satish Dhawan Space Centre, Sriharikota — India's primary coastal orbital launch range on the Bay of Bengal.</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Equal Co-Credit Strip -->
+      <section class="co-credit-strip" aria-label="Project credits">
+        <div class="container co-credit-bar">
+          <span class="co-credit-label">Presented jointly by</span>
+          <div class="co-credit-lockup">
+            <span class="credit-entity">CMR School, Kundapally</span>
+            <span class="credit-divider" aria-hidden="true"></span>
+            <a href="https://oroindia.com" class="credit-entity" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Quantitative Metrics Strip -->
+      <section class="metrics-band" aria-label="Archive summary metrics">
+        <div class="container metrics-grid">
+          <div class="metric-cell">
+            <p class="metric-value">20<span class="metric-unit">missions</span></p>
+            <p class="metric-label">Verified milestones catalogued from INCOSPAR to SpaDeX</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value">63<span class="metric-unit">years</span></p>
+            <p class="metric-label">Continuous span from 1962 formation to 2025 orbital docking</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value">104<span class="metric-unit">satellites</span></p>
+            <p class="metric-label">Deployed on a single PSLV-C37 launch in February 2017</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value">4th<span class="metric-unit">nation</span></p>
+            <p class="metric-label">To achieve autonomous orbital docking with SpaDeX in 2025</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Era Preview Rail -->
+      <section class="section" aria-labelledby="eras-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow data-num">01 / Flight Eras</p>
+              <h2 id="eras-heading" class="section-title">Four chapters of Indian spaceflight</h2>
+              <p class="section-subtitle">Select any era to jump straight into the corresponding segment of the horizontal timeline.</p>
+            </div>
+            <a href="timeline.html" class="btn btn-ghost btn-sm">View all 20 missions</a>
+          </div>
+
+          <div class="era-preview-strip" role="region" aria-label="Spaceflight eras preview">
+            <div class="era-preview-rail">
+              <a href="timeline.html?era=Foundations" class="era-node-card">
+                <span class="era-span">1962 – 1979</span>
+                <h3 class="era-node-title">Foundations</h3>
+                <p class="era-node-desc">From INCOSPAR and Thumba sounding rockets to the establishment of ISRO and India's first satellites, Aryabhata and Bhaskara-I.</p>
+                <div class="era-node-footer">
+                  <span class="data-num">5 milestones</span>
+                  <span class="era-node-link">Open era</span>
+                </div>
+              </a>
+
+              <a href="timeline.html?era=Orbital%20Reach" class="era-node-card">
+                <span class="era-span">1980 – 2016</span>
+                <h3 class="era-node-title">Orbital Reach</h3>
+                <p class="era-node-desc">Independent orbital access with SLV-3, operational INSAT and IRS networks, PSLV, GSLV cryogenic mastery, and NavIC navigation.</p>
+                <div class="era-node-footer">
+                  <span class="data-num">7 milestones</span>
+                  <span class="era-node-link">Open era</span>
+                </div>
+              </a>
+
+              <a href="timeline.html?era=Lunar%20%26%20Mars" class="era-node-card">
+                <span class="era-span">2008 – 2023</span>
+                <h3 class="era-node-title">Lunar &amp; Mars</h3>
+                <p class="era-node-desc">Water discovery on the Moon, first-attempt Mars orbit insertion, 104-satellite launch, south-polar soft landing, and Aditya-L1 at Sun–Earth L1.</p>
+                <div class="era-node-footer">
+                  <span class="data-num">6 milestones</span>
+                  <span class="era-node-link">Open era</span>
+                </div>
+              </a>
+
+              <a href="timeline.html?era=Next%20Horizon" class="era-node-card">
+                <span class="era-span">2024 – 2025</span>
+                <h3 class="era-node-title">Next Horizon</h3>
+                <p class="era-node-desc">Dedicated X-ray polarimetry, reusable winged landing trials with Pushpak, and autonomous in-orbit docking demonstrated by SpaDeX.</p>
+                <div class="era-node-footer">
+                  <span class="data-num">2 milestones</span>
+                  <span class="era-node-link">Open era</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Deep-Space Spotlights -->
+      <section class="section section-surface" aria-labelledby="spotlight-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow data-num">02 / Landmark Missions</p>
+              <h2 id="spotlight-heading" class="section-title">Deep-space &amp; orbital breakthroughs</h2>
+              <p class="section-subtitle">Three defining missions that expanded India's reach from Earth orbit to the Moon, Mars, and the Sun–Earth L1 point.</p>
+            </div>
+          </div>
+
+          <div class="spotlight-grid">
+            <article class="spotlight-card">
+              <div class="spotlight-media">
+                <img
+                  src="src/assets/images/isro_chandrayaan_lunar_1798527560877.jpg"
+                  alt="Four-legged gold thermal-foiled lunar lander standing on cratered south-polar lunar terrain"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="spotlight-body">
+                <p class="muted-meta">
+                  <span class="data-num">23 Aug 2023</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Deep Space</span>
+                </p>
+                <h3 class="spotlight-title">Chandrayaan-3</h3>
+                <p class="spotlight-summary">Achieved a soft landing near the lunar south pole with the Vikram lander and deployed the Pragyan rover to confirm sulfur and elemental signatures.</p>
+                <dl class="spotlight-specs">
+                  <div>
+                    <dt class="spec-label">Vehicle</dt>
+                    <dd class="spec-value">LVM3-M4</dd>
+                  </div>
+                  <div>
+                    <dt class="spec-label">Touchdown</dt>
+                    <dd class="spec-value">69.37° S</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+
+            <article class="spotlight-card">
+              <div class="spotlight-media">
+                <img
+                  src="src/assets/images/isro_mangalyaan_mars_1798527562434.jpg"
+                  alt="Gold-foiled interplanetary orbiter with dish antenna and solar wing above the curved horizon of Mars"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="spotlight-body">
+                <p class="muted-meta">
+                  <span class="data-num">24 Sep 2014</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Deep Space</span>
+                </p>
+                <h3 class="spotlight-title">Mars Orbiter Mission</h3>
+                <p class="spotlight-summary">Placed India into Martian orbit on its very first attempt, operating for nearly eight years against an original six-month design life.</p>
+                <dl class="spotlight-specs">
+                  <div>
+                    <dt class="spec-label">Vehicle</dt>
+                    <dd class="spec-value">PSLV-C25</dd>
+                  </div>
+                  <div>
+                    <dt class="spec-label">Duration</dt>
+                    <dd class="spec-value">~8 years</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+
+            <article class="spotlight-card">
+              <div class="spotlight-media">
+                <img
+                  src="src/assets/images/isro_spadex_docking_1798527561456.jpg"
+                  alt="Two white-and-gold satellites aligned nose-to-nose during autonomous orbital docking above Earth"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="spotlight-body">
+                <p class="muted-meta">
+                  <span class="data-num">16 Jan 2025</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Docking</span>
+                </p>
+                <h3 class="spotlight-title">SpaDeX</h3>
+                <p class="spotlight-summary">Executed autonomous rendezvous, docking, and power transfer between SDX01 Chaser and SDX02 Target satellites in low Earth orbit.</p>
+                <dl class="spotlight-specs">
+                  <div>
+                    <dt class="spec-label">Vehicle</dt>
+                    <dd class="spec-value">PSLV-C60</dd>
+                  </div>
+                  <div>
+                    <dt class="spec-label">Orbit</dt>
+                    <dd class="spec-value">475 km LEO</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Orbital Regime Selector -->
+      <section class="section" aria-labelledby="orbital-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow data-num">03 / Mission Profiles</p>
+              <h2 id="orbital-heading" class="section-title">How ISRO profiles its trajectories</h2>
+              <p class="section-subtitle">Switch between orbital regimes to inspect the geometry and representative spacecraft used across India's mission archive.</p>
+            </div>
+          </div>
+
+          <div class="orbital-split">
+            <div class="orbital-diagram-frame">
+              <svg
+                id="orbital-svg"
+                class="orbital-svg"
+                viewBox="0 0 640 300"
+                role="img"
+                aria-label="Schematic diagram comparing ISRO Earth, lunar, L1, and Mars trajectories"
+              >
+                <defs>
+                  <pattern id="plot-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1d2b3f" stroke-width="1"></path>
+                  </pattern>
+                </defs>
+                <rect width="640" height="300" fill="#0b131e" rx="4"></rect>
+                <rect width="640" height="300" fill="url(#plot-grid)" rx="4"></rect>
+
+                <!-- Axis Reference Lines -->
+                <line x1="24" y1="150" x2="616" y2="150" stroke="#26384f" stroke-width="1" stroke-dasharray="4 6"></line>
+                <line x1="120" y1="24" x2="120" y2="276" stroke="#26384f" stroke-width="1" stroke-dasharray="4 6"></line>
+
+                <!-- Earth Body -->
+                <circle cx="120" cy="150" r="24" fill="#1b3a5c" stroke="#5a9ad4" stroke-width="2"></circle>
+                <circle cx="120" cy="150" r="8" fill="#5a9ad4" fill-opacity="0.35"></circle>
+                <text x="120" y="198" text-anchor="middle" fill="#a6b7cb" font-family="monospace" font-size="11">EARTH</text>
+
+                <!-- Orbit Arcs -->
+                <circle
+                  id="arc-leo"
+                  cx="120"
+                  cy="150"
+                  r="50"
+                  fill="none"
+                  stroke="#eb7a35"
+                  stroke-width="2.5"
+                ></circle>
+                <ellipse
+                  id="arc-geo"
+                  cx="120"
+                  cy="150"
+                  rx="102"
+                  ry="88"
+                  fill="none"
+                  stroke="#324661"
+                  stroke-width="1.5"
+                ></ellipse>
+                <path
+                  id="arc-lunar"
+                  d="M 120 100 C 210 22, 360 22, 412 136"
+                  fill="none"
+                  stroke="#324661"
+                  stroke-width="1.5"
+                  stroke-dasharray="5 5"
+                ></path>
+                <path
+                  id="arc-deep"
+                  d="M 120 120 C 225 46, 420 46, 560 150"
+                  fill="none"
+                  stroke="#324661"
+                  stroke-width="1.5"
+                  stroke-dasharray="5 5"
+                ></path>
+
+                <!-- Moon Node -->
+                <circle id="node-moon" cx="416" cy="150" r="14" fill="#202a38" stroke="#8498b0" stroke-width="1.5"></circle>
+                <text x="416" y="186" text-anchor="middle" fill="#8498b0" font-family="monospace" font-size="11">MOON</text>
+
+                <!-- L1 / Mars Target Node -->
+                <circle id="node-target" cx="560" cy="150" r="18" fill="#3a231c" stroke="#8498b0" stroke-width="1.5"></circle>
+                <text id="label-target" x="560" y="190" text-anchor="middle" fill="#8498b0" font-family="monospace" font-size="11">L1 / MARS</text>
+
+                <!-- Active Spacecraft Marker -->
+                <circle id="active-craft" cx="170" cy="150" r="6" fill="#eb7a35" stroke="#0a1019" stroke-width="2"></circle>
+              </svg>
+
+              <div class="orbit-tab-row" role="group" aria-label="Select orbital regime">
+                <button type="button" class="segment-btn" data-orbit="leo" aria-pressed="true">Low Earth / SSO</button>
+                <button type="button" class="segment-btn" data-orbit="geo" aria-pressed="false">Geostationary / NavIC</button>
+                <button type="button" class="segment-btn" data-orbit="lunar" aria-pressed="false">Lunar Transfer</button>
+                <button type="button" class="segment-btn" data-orbit="deep" aria-pressed="false">L1 &amp; Mars</button>
+              </div>
+            </div>
+
+            <div class="orbital-detail-panel" aria-live="polite">
+              <div>
+                <p id="orbit-kicker" class="section-eyebrow data-num">Regime 01 / 400 – 900 km</p>
+                <h3 id="orbit-title" class="orbital-detail-title">Sun-Synchronous &amp; Low Earth Orbit</h3>
+                <p id="orbit-text" class="orbital-detail-text">
+                  The backbone of Indian Earth observation and multi-satellite rideshares. PSLV places remote-sensing satellites into polar sun-synchronous orbits so every pass crosses terrain under consistent daylight, while SpaDeX proved autonomous docking at 475 km.
+                </p>
+              </div>
+              <dl class="orbital-dl">
+                <div>
+                  <dt>Primary Launcher</dt>
+                  <dd id="orbit-vehicle">PSLV / SSLV</dd>
+                </div>
+                <div>
+                  <dt>Key Milestones</dt>
+                  <dd id="orbit-missions">IRS-1A, PSLV-C37, SpaDeX</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="index.html" class="footer-brand">ISRO Milestones Timeline</a>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Overview</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="co-credit-lockup" aria-label="Equal project credits">
+            <span class="credit-entity">CMR School, Kundapally</span>
+            <span class="credit-divider" aria-hidden="true"></span>
+            <a href="https://oroindia.com" class="credit-entity" target="_blank" rel="noopener noreferrer">Powered by Oroindia.com</a>
+          </div>
+          <p class="footer-note">Educational static archive · Indian space milestones 1962–2025</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

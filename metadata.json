@@ -1,0 +1,6 @@
+{
+  "name": "ISRO Milestones Timeline",
+  "description": "A mission-control minimal static multi-page archive tracing India's space exploration milestones from INCOSPAR to autonomous orbital docking, credited equally to CMR School, Kundapally and Powered by Oroindia.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
